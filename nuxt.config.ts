@@ -129,6 +129,13 @@ export default defineNuxtConfig({
           { field: 'path', operator: 'LIKE', value: '/Javascript%' }
         ]
       },
+      {
+        title: 'Golang',
+        contentCollection: 'docs',
+        contentFilters: [
+          { field: 'path', operator: 'LIKE', value: '/Javascript%' }
+        ]
+      },
     ]
   },
 
