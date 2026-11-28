@@ -22,12 +22,27 @@ export default defineNuxtConfig({
       markdown: {
         toc: {
           searchDepth: 1
-        }
+        },
+        highlight: {
+          theme: "github-dark",
+          langs: [
+              'csharp',
+              'javascript',
+              'typescript',
+              'json',
+              'bash',
+              'sql',
+              'python',
+              'go',
+              'vb',
+              'bat',
+            ],
+          }
       }
     },
     experimental: {
       sqliteConnector: 'native'
-    }
+    },
   },
 
   ui: {
@@ -66,26 +81,54 @@ export default defineNuxtConfig({
     },
     sections: [
       {
-        title: 'Getting Started',
+        title: 'TotalAgility',
         contentCollection: 'docs',
         contentFilters: [
-          { field: 'path', operator: 'LIKE', value: '/getting-started%' }
+          { field: 'path', operator: 'LIKE', value: '/TotalAgility%' }
         ]
       },
       {
-        title: 'Essentials',
+        title: 'MarkDown',
         contentCollection: 'docs',
         contentFilters: [
-          { field: 'path', operator: 'LIKE', value: '/essentials%' }
+          { field: 'path', operator: 'LIKE', value: '/MarkDown%' }
         ]
       },
       {
-        title: 'AI',
+        title: 'Python',
         contentCollection: 'docs',
         contentFilters: [
-          { field: 'path', operator: 'LIKE', value: '/ai%' }
+          { field: 'path', operator: 'LIKE', value: '/Pythons%' }
         ]
-      }
+      },
+      {
+        title: 'Powershell',
+        contentCollection: 'docs',
+        contentFilters: [
+          { field: 'path', operator: 'LIKE', value: '/Powershell%' }
+        ]
+      },
+      {
+        title: 'C#',
+        contentCollection: 'docs',
+        contentFilters: [
+          { field: 'path', operator: 'LIKE', value: '/C#%' }
+        ]
+      },
+      {
+        title: 'Docker',
+        contentCollection: 'docs',
+        contentFilters: [
+          { field: 'path', operator: 'LIKE', value: '/Docker%' }
+        ]
+      },
+      {
+        title: 'Javascript',
+        contentCollection: 'docs',
+        contentFilters: [
+          { field: 'path', operator: 'LIKE', value: '/Javascript%' }
+        ]
+      },
     ]
   },
 
@@ -99,7 +142,7 @@ export default defineNuxtConfig({
 
   prerender: {
     routes: [
-      '/'
+      '/TotalAgility'
     ],
     crawlLinks: true
   }
