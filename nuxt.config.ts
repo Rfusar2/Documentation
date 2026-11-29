@@ -84,56 +84,56 @@ export default defineNuxtConfig({
         title: 'TotalAgility',
         contentCollection: 'docs',
         contentFilters: [
-          { field: 'path', operator: 'LIKE', value: '/TotalAgility%' }
+          { field: 'path', operator: 'LIKE', value: '/totalagility%' }
         ]
       },
       {
         title: 'MarkDown',
         contentCollection: 'docs',
         contentFilters: [
-          { field: 'path', operator: 'LIKE', value: '/MarkDown%' }
+          { field: 'path', operator: 'LIKE', value: '/markdown%' }
         ]
       },
       {
         title: 'Python',
         contentCollection: 'docs',
         contentFilters: [
-          { field: 'path', operator: 'LIKE', value: '/Pythons%' }
+          { field: 'path', operator: 'LIKE', value: '/python%' }
         ]
       },
       {
         title: 'Powershell',
         contentCollection: 'docs',
         contentFilters: [
-          { field: 'path', operator: 'LIKE', value: '/Powershell%' }
+          { field: 'path', operator: 'LIKE', value: '/powershell%' }
         ]
       },
       {
         title: 'C#',
         contentCollection: 'docs',
         contentFilters: [
-          { field: 'path', operator: 'LIKE', value: '/C#%' }
+          { field: 'path', operator: 'LIKE', value: '/c#%' }
         ]
       },
       {
         title: 'Docker',
         contentCollection: 'docs',
         contentFilters: [
-          { field: 'path', operator: 'LIKE', value: '/Docker%' }
+          { field: 'path', operator: 'LIKE', value: '/docker%' }
         ]
       },
       {
         title: 'Javascript',
         contentCollection: 'docs',
         contentFilters: [
-          { field: 'path', operator: 'LIKE', value: '/Javascript%' }
+          { field: 'path', operator: 'LIKE', value: '/javascript%' }
         ]
       },
       {
         title: 'Golang',
         contentCollection: 'docs',
         contentFilters: [
-          { field: 'path', operator: 'LIKE', value: '/Javascript%' }
+          { field: 'path', operator: 'LIKE', value: '/golang%' }
         ]
       },
     ]
@@ -149,7 +149,7 @@ export default defineNuxtConfig({
 
   prerender: {
     routes: [
-      '/TotalAgility'
+      '/totalagility'
     ],
     crawlLinks: true
   }

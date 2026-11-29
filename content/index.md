@@ -16,7 +16,7 @@ Documentazione [Generale]{.text-primary}.
 #links
   :::u-button
   ---
-  to: /getting-started
+  to: /totalagility
   size: xl
   trailing-icon: i-lucide-arrow-right
   ---
