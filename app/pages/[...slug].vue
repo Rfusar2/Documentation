@@ -37,12 +37,6 @@ const headline = computed(() => findPageHeadline(navigation?.value, page.value?.
 
 defineOgImage('Docs', { title, description, headline: headline.value })
 
-const links = computed(() => {
-  const links = []
-  if (toc?.bottom?.edit) {}
-
-  return [...links, ...(toc?.bottom?.links || [])].filter(Boolean)
-})
 </script>
 
 <template>
@@ -52,15 +46,6 @@ const links = computed(() => {
       :description="page.description"
       :headline="headline"
     >
-      <template #links>
-        <UButton
-          v-for="(link, index) in page.links"
-          :key="index"
-          v-bind="link"
-        />
-
-        <PageHeaderLinks />
-      </template>
     </UPageHeader>
 
     <UPageBody>
@@ -95,10 +80,6 @@ const links = computed(() => {
               type="dashed"
             />
 
-            <UPageLinks
-              :title="toc.bottom.title"
-              :links="links"
-            />
           </div>
         </template>
       </UContentToc>
