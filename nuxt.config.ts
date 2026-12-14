@@ -37,6 +37,7 @@ export default defineNuxtConfig({
               'vb',
               'bat',
               'docker',
+              'lua',
             ],
           }
       }
