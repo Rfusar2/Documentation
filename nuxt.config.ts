@@ -38,6 +38,7 @@ export default defineNuxtConfig({
               'bat',
               'docker',
               'lua',
+              'ps1',
             ],
           }
       }
