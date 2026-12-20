@@ -39,6 +39,7 @@ export default defineNuxtConfig({
               'docker',
               'lua',
               'ps1',
+              'yaml',
             ],
           }
       }
